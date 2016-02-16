@@ -1,5 +1,6 @@
 > Exynize platform wiki
 
 How things work:
-  - [What does architecture looks like?](https://github.com/Exynize/exynize-platform/wiki/Architecture-overview)
-  - [How source components work?]()
+  - [How does architecture look like?](https://github.com/Exynize/exynize-platform/wiki/Architecture-overview)
+  - Components:
+    - [How source components work?](https://github.com/Exynize/exynize-platform/wiki/Source-components)
