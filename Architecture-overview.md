@@ -1,5 +1,3 @@
-# Architecture overview
-
 > A general overview of the architecture and workflow of Exynize platform
 
 Exynize platform is based on technologies provided by modern javascript stack to make it easy to learn, develop and run custom functions and pipelines in the cloud.
