@@ -54,6 +54,7 @@ Exynize will automatically install the required package during the execution of 
 ## HTTP and WebSocket input to source components
 
 It is also possible to use HTTP requests and WebSocket to pass additional data to sources that are already running.  
+The input will be mapped to the URI of the pipeline appended by `/input`, e.g. `http://alpha.exynize.com/pipeline/user/pipeline/input`.  
 There are two ways to handle this.
 
 ### Simple way
@@ -83,6 +84,10 @@ const incoming = new Rx.Subject();
 // define object that will handle only incoming GET requests
 export const routeHandler = {
     get: (req) => incoming.onNext(req.query)
+    // other possible methods:
+    // "post" for POST requests
+    // "put" for PUT requests
+    // "ws" for WebSocket connection
 };
 // main source function
 export default (observable) => {
