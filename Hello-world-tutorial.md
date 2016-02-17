@@ -37,13 +37,21 @@ You can test this by entering `Hello world!` into data field in Exynize editor a
 
 # Step 3: Basic string renderer
 
+Finally, we need to create a render component that will display results.
+We'll create a simple one that will just render incoming data a string.
+Here's how the code will look:
 ```js
 export default () => React.createClass({
     render() {
-        return <div>{JSON.stringify(this.props.data)}</div>;
+        return <div>{this.props.data}</div>;
     }
 });
 ```
+
+As mentioned in the description of [render components](https://github.com/Exynize/exynize-platform/wiki/Render-components), the function that we export as default in this code will be used to create a React component that will be displayed to user.  
+
+You can test this component by entering `Hello world!` into data field in Exynize editor and hitting "Test" button.
+You will see rendered representation of your component.
 
 # Step 4: Pipeline assembly
 
