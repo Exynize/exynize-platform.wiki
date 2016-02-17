@@ -45,12 +45,6 @@ export default (url, observable) => {
 
 Note that `observable` variable will always be the __last__ parameter of the function.
 
-## Importing third-party node modules from NPM
-
-Exynize provides a way to easily import and use third-party node modules from npm.  
-All you need to do for it is simply write the import statement (e.g. config example above).  
-Exynize will automatically install the required package during the execution of your component.  
-
 ## HTTP and WebSocket input to source components
 
 It is also possible to use HTTP requests and WebSocket to pass additional data to sources that are already running.  
