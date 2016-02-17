@@ -80,3 +80,11 @@ Find the component you've created in third step of this tutorial and click "Sele
 Make sure to test the pipeline by pressing "Test" button before saving it using the "Save" button.
 
 # Step 5: Running and viewing results
+
+Now that you've assembled, tested and saved your new pipeline, you can navigate to "Browser pipelines" tab to see it there.  
+To start it, simply press "Start" button next to it.
+Doing so will execute the pipeline in the runners and produce the output that can be viewed in one of three ways:
+
+1. You can view the rendered result by clicking "Web" button next to pipeline name
+2. You can view execution logs by clicking "Log" button next to pipeline name
+3. You can get the resulting data by sending HTTP GET request to pipeline URL with `accept: json` header
