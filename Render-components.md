@@ -34,12 +34,6 @@ export default () => React.createClass({
 });
 ```
 
-## Importing third-party node modules from NPM
-
-Exynize provides a way to easily import and use third-party node modules from npm.  
-All you need to do for it is simply write the import statement (e.g. config example above).  
-Exynize will automatically install the required package during the execution of your component.  
-
 ## Examples
 
 You can find real-world examples of render components in [usecases folder](https://github.com/Exynize/exynize-platform/tree/master/usecases), currently the following ones are available:
