@@ -35,12 +35,6 @@ export default (data) => Rx.Observable
     }));
 ```
 
-## Importing third-party node modules from NPM
-
-Exynize provides a way to easily import and use third-party node modules from npm.  
-All you need to do for it is simply write the import statement (e.g. config example above).  
-Exynize will automatically install the required package during the execution of your component.  
-
 ## Providing configuration options
 
 Sometimes you might need to allow to pass configuration options for the processor.  
