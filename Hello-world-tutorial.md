@@ -43,7 +43,7 @@ Here's how the code will look:
 ```js
 export default () => React.createClass({
     render() {
-        return <div>{this.props.data}</div>;
+        return <h2>{this.props.data}</h2>;
     }
 });
 ```
