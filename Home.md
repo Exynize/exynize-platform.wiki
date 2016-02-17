@@ -8,3 +8,9 @@ How things work:
     - [Processor components](https://github.com/Exynize/exynize-platform/wiki/Processor-components)
     - [Render components](https://github.com/Exynize/exynize-platform/wiki/Render-components)
   - [Pipelines](https://github.com/Exynize/exynize-platform/wiki/Pipelines)
+  - Tutorials:
+    - [Hello world](https://github.com/Exynize/exynize-platform/wiki/Hello-world-tutorial)
+    - [BBC world news map](https://github.com/Exynize/exynize-platform/wiki/BBC-world-news-map-tutorial)
+    - [Twitter product comparison](https://github.com/Exynize/exynize-platform/wiki/Twitter-product-comparison-tutorial)
+    - [Slack bot](https://github.com/Exynize/exynize-platform/wiki/Slack-bot-tutorial)
+    - [Slack slash command](https://github.com/Exynize/exynize-platform/wiki/Slack-slash-command-tutorial)
