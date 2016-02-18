@@ -75,7 +75,6 @@ This processor will first calculate sentiments for the `text` field of incoming 
 You can test this by entering `{"text": "all is good"}` into data field in Exynize editor and hitting "Test" button.
 
 After test succeeds, hit the "Save" button to save your new processor component.  
-You can find all your saved components as well as all public components in "Browse components" tab.
 
 # Step 3: Basic product renderer
 
