@@ -311,6 +311,7 @@ Now that all the components have been created, we need to assemble them into a p
 When adding RSS source, you'll need to provide BBC world news RSS URL: `http://feeds.bbci.co.uk/news/world/rss.xml`
 
 Processors do not require any configuration - just adding them is sufficient.
+But make sure to add the processor in same order we'd created them here - __order is important__.
 
 Finally, also no configuration is required when adding render component.
 
