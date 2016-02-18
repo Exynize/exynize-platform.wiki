@@ -220,7 +220,7 @@ export default (inputData) => Rx.Observable.return(inputData)
 });
 ```
 
-This processor will use all annotations with type `Location` to fetch geo coordinates for them, then it'll append resulting coordinates to the data and return this new data. You can test this by entering the following data into data field in Exynize editor and hitting "Test" button: `{"annotations": [{types: ["Location"], name: "Leipzig"}]}`
+This processor will use all annotations with type `Location` to fetch geo coordinates for them, then it'll append resulting coordinates to the data and return this new data. You can test this by entering the following data into data field in Exynize editor and hitting "Test" button: `{"annotations": [{"types": ["Location"], "name": "Leipzig"}]}`
 
 After test succeeds, hit the "Save" button to save your new processor component.
 
