@@ -109,3 +109,5 @@ Make sure to test the pipeline by pressing "Test" button before saving it using 
 # Step 6: Running and viewing results
 
 Now that you've assembled, tested and saved your new pipeline, you can start it and view the rendered result by clicking "Web" button next to pipeline name.
+
+Once you do a direct mention to the bot in Slack, you should see the results of the search appear as a response to you in Slack almost immediately.
