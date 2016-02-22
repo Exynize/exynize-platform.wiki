@@ -9,9 +9,11 @@ Here's how the code will look:
 const subj = new Rx.Subject();
 // listen for all requests
 export const routeHandler = (req) => subj.onNext(req);
-//
+// main function
 export default (obs) => {
+    // (optional) send init for debugging purposes
     obs.onNext('init');
+    // pipe HTTP requests to output
     subj.subscribe(obs);
 };
 
