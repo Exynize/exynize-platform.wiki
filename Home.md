@@ -45,3 +45,5 @@ You can additionally read the following tutorials:
 - [BBC world news sentiments map tutorial](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-BBC-world-news-map)
 - [Slack slash command tutorial](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-slash-command)
 - [Slack search bot tutorial](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-bot)
+
+For all available articles, see [Table of content](https://github.com/Exynize/exynize-platform/wiki/Table-of-content)
