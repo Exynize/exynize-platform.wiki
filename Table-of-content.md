@@ -12,4 +12,5 @@ Tutorials:
   - [Twitter product comparison](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Twitter-product-comparison)
   - [BBC world news map](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-BBC-world-news-map)
   - [Slack slash command](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-slash-command)
+  - [Simple chat](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Simple-chat)
   - [Slack bot](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-bot)
