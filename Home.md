@@ -5,6 +5,8 @@
 > Features might be changed in backward-incompatible ways, things might break
 > and it is not recommended for production use.
 
+**Try it live at http://alpha.exynize.com**
+
 Exynize is a lightweight asynchronous compute solution that allows you to create small, single-purpose functions (and pipelines from those functions) that respond to cloud events without the need to manage a server or a runtime environment.
 
 [Start by trying "Hello world" tutorial.](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Hello-world)
