@@ -7,17 +7,17 @@
 
 **Try it live at http://alpha.exynize.com**
 
-Exynize is a lightweight asynchronous compute solution that allows you to create small, single-purpose functions (and pipelines from those functions) that respond to cloud events without the need to manage a server or a runtime environment.
+Exynize is a lightweight asynchronous compute solution that allows you to create small, single-purpose functions (and pipelines from those functions) that respond to incoming events and data without the need to manage a server or a runtime environment.
 
 [Start by trying "Hello world" tutorial.](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Hello-world)
 
 Exynize is written in Javascript and execute in a managed Node.js environment. Exynize provides three different types of functions (also refered to as "components"):
 
 * [Source components](https://github.com/Exynize/exynize-platform/wiki/Components:-Source) - generate events and/or data that should be processed.
-* [Processor components](https://github.com/Exynize/exynize-platform/wiki/Components:-Processor) - processes the incoming data, can be either plugged into source or chained after another processor.
+* [Processor components](https://github.com/Exynize/exynize-platform/wiki/Components:-Processor) - process the incoming data, can be either plugged into source or chained after another processor.
 * [Render components](https://github.com/Exynize/exynize-platform/wiki/Components:-Render) - renders the final result as HTML.
 
-All components are executed as stand-alone microservices and can do processing in real-time as more events/data comes in. You can find out more on how components work in a [Components](https://github.com/Exynize/exynize-platform/wiki/Components:-General-concepts) wiki page. Those components can be combined into more complex processing functions called "pipelines". Pipeline always includes one source, at least one processor and one renderer. You can find out more on how pipelines work in a [Pipelines](https://github.com/Exynize/exynize-platform/wiki/Pipelines) wiki page.
+All components are executed as stand-alone microservices and can do processing in real-time as more events/data comes in. You can find out more on how components work on a [Components](https://github.com/Exynize/exynize-platform/wiki/Components:-General-concepts) wiki page. Those components can be combined into more complex processing functions called "pipelines". Pipeline always includes one source, at least one processor and one renderer. You can find out more on how pipelines work on a [Pipelines](https://github.com/Exynize/exynize-platform/wiki/Pipelines) wiki page.
 
 [Read more about Exynize architecture.](https://github.com/Exynize/exynize-platform/wiki/Architecture-overview)
 
