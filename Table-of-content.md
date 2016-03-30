@@ -14,3 +14,4 @@ Tutorials:
   - [Slack slash command](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-slash-command)
   - [Simple chat](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Simple-chat)
   - [Slack bot](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Slack-bot)
+  - [Telegram bot](https://github.com/Exynize/exynize-platform/wiki/Tutorial:-Telegram-bot)
